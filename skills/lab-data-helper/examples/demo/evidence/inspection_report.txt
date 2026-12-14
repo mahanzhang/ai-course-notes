@@ -1,0 +1,20 @@
+文件：raw_data.csv
+数据：8 行，6 列
+列名：sample_id | treatment | replicate | plant_height | health_score | note
+完全重复的数据行：1
+
+逐列检查：
+- sample_id：文字列或混合列，缺 0 个；示例：C-1、C-2、C-3
+- treatment：文字列或混合列，缺 0 个；示例：对照组、对照组、对照组
+- replicate：数字列，缺 0 个；范围 1～4；平均 2.375
+- plant_height：数字列，缺 1 个；范围 11.8～14.6；平均 13.385714
+- health_score：数字列，缺 0 个；范围 3～5；平均 4.125
+- note：文字列或混合列，缺 6 个；示例：株高缺失、轻微卷叶
+
+前 5 行预览：
+sample_id | treatment | replicate | plant_height | health_score | note
+C-1 | 对照组 | 1 | 12.1 | 5 | （空）
+C-2 | 对照组 | 2 | NA | 5 | 株高缺失
+C-3 | 对照组 | 3 | 11.8 | 4 | （空）
+C-4 | 对照组 | 4 | 12.4 | 5 | （空）
+T-1 | 菌液处理组 | 1 | 14.3 | 3 | 轻微卷叶
